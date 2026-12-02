@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Single source of truth for the project landing pages.
 
-Prices come from "Sales Availability 19 Nov 2026" (column Grand Total = full price before
+Prices come from "Sales Availability 2 Dec 2026" (column Grand Total = full price before
 any discount). Update the numbers here and run:  python3 tools/build.py
 """
 
@@ -21,7 +21,7 @@ SITE = {
 }
 
 # Order = order of the "other projects" carousel.
-# Prices: "Sales Availability Report" 19 Nov 2026 — lowest Grand Total per unit type (full price, no discount).
+# Prices: "Sales Availability Report" 2 Dec 2026 — lowest Grand Total per unit type (full price, no discount).
 # Payment plans: sent by Ibrahim on 26 Oct 2026. `terms` = (years, discount %); 0 = original price.
 PROJECTS = {
     "hacienda-ras-el-hekma": {
@@ -30,7 +30,7 @@ PROJECTS = {
         "ready": True,
         "area": {"ar": "رأس الحكمة — الساحل الشمالي", "en": "Ras El Hekma — North Coast"},
         "region": {"ar": "مطروح", "en": "Matrouh"},
-        "price_from": 12243000,
+        "price_from": 12458000,
         "delivery": "2030",
         "deliv_years": 4,  # label on every unit card
         "types": {"ar": ["Beach Homes", "شاليهات", "توين هاوس", "فيلات"], "en": ["Beach Homes", "Chalets", "Twin Houses", "Villas"]},
@@ -47,11 +47,11 @@ PROJECTS = {
         "seo": {
             "ar": {
                 "title": "هاسيندا رأس الحكمة | أسعار Hacienda Ras El Hekma 2026",
-                "desc": "هاسيندا رأس الحكمة من بالم هيلز: Beach Homes وشاليهات وفيلات متشطبة بالكامل بمقدم 5% وتقسيط حتى 10 سنوات. الأسعار تبدأ من 12,243,000 جنيه. استلام 2030.",
+                "desc": "هاسيندا رأس الحكمة من بالم هيلز: Beach Homes وشاليهات وفيلات متشطبة بالكامل بمقدم 5% وتقسيط حتى 10 سنوات. الأسعار تبدأ من 12,458,000 جنيه. استلام 2030.",
             },
             "en": {
                 "title": "Hacienda Ras El Hekma | Prices & Payment Plans 2026",
-                "desc": "Hacienda Ras El Hekma by Palm Hills: fully finished beach homes, chalets and villas with 5% down payment and up to 10 years. Prices from EGP 12,243,000. Delivery 2030.",
+                "desc": "Hacienda Ras El Hekma by Palm Hills: fully finished beach homes, chalets and villas with 5% down payment and up to 10 years. Prices from EGP 12,458,000. Delivery 2030.",
             },
         },
         "about": {
@@ -95,19 +95,19 @@ PROJECTS = {
             {"name": "Crest Villa", "sub": {"ar": "فيلا الصف الخامس — روف 99 م²", "en": "Fifth-row villa — 99 m² roof"},
              "bua": "312", "land": "419", "price": 82188000, "finish": "ff", "badges": ["Sea View"], "imgs": ["crest-villa-s"]},
             {"name": "Duo Twin", "sub": {"ar": "توين هاوس — روف 91 م²", "en": "Twin house — 91 m² roof"},
-             "bua": "253", "land": "320", "price": 48773000, "finish": "ff", "badges": [], "imgs": ["duo-twin-s"]},
+             "bua": "253", "land": "320", "price": 49630000, "finish": "ff", "badges": [], "imgs": ["duo-twin-s"]},
             {"name": "Seabreeze Grand Chalet", "sub": {"ar": "أرضي بجاردن 200 م² أو أول بروف 82 م²", "en": "Ground with 200 m² garden, or first floor with 82 m² roof"},
-             "area": "202 – 215", "price": 33658000, "finish": "ff", "badges": ["Ground", "First"], "imgs": ["seabreeze-a-s"]},
+             "area": "202 – 215", "price": 34248000, "finish": "ff", "badges": ["Ground", "First"], "imgs": ["seabreeze-a-s"]},
             {"name": "Seabreeze Senior Chalet", "sub": {"ar": "أرضي بجاردن 212 م² أو أول بروف 84 م²", "en": "Ground with 212 m² garden, or first floor with 84 m² roof"},
-             "area": "167", "price": 27648000, "finish": "ff", "badges": ["Ground", "First"], "imgs": ["senior-chalet-s"]},
+             "area": "167", "price": 28133000, "finish": "ff", "badges": ["Ground", "First"], "imgs": ["senior-chalet-s"]},
             {"name": "Seabreeze Junior Chalet", "sub": {"ar": "أرضي بجاردن 175 م² أو أول بروف 85 م²", "en": "Ground with 175 m² garden, or first floor with 85 m² roof"},
-             "area": "141", "price": 23995000, "finish": "ff", "badges": ["Ground", "First"], "imgs": ["seabreeze-b-s"]},
+             "area": "141", "price": 24417000, "finish": "ff", "badges": ["Ground", "First"], "imgs": ["seabreeze-b-s"]},
             {"name": "Beach Home 3 Bedrooms", "sub": {"ar": "شقة 3 غرف نوم", "en": "Three-bedroom apartment"},
-             "area": "143", "price": 18448000, "finish": "ff", "badges": ["Typical"], "imgs": ["beach-homes-a-s", "beach-homes-b-s"]},
+             "area": "143", "price": 18772000, "finish": "ff", "badges": ["Typical"], "imgs": ["beach-homes-a-s", "beach-homes-b-s"]},
             {"name": "Beach Home 2 Bedrooms", "sub": {"ar": "شقة غرفتين نوم", "en": "Two-bedroom apartment"},
-             "area": "105 – 107", "price": 15545000, "finish": "ff", "badges": ["Typical"], "imgs": ["beach-homes-b-s", "beach-homes-a-s"]},
+             "area": "105 – 107", "price": 15818000, "finish": "ff", "badges": ["Typical"], "imgs": ["beach-homes-b-s", "beach-homes-a-s"]},
             {"name": "Beach Home 1 Bedroom", "sub": {"ar": "شقة غرفة نوم واحدة", "en": "One-bedroom apartment"},
-             "area": "65", "price": 12243000, "finish": "ff", "badges": ["Typical"], "imgs": ["beach-homes-a-s", "beach-homes-b-s"]},
+             "area": "65", "price": 12458000, "finish": "ff", "badges": ["Typical"], "imgs": ["beach-homes-a-s", "beach-homes-b-s"]},
         ],
         "loc_p": {"ar": "على الطريق الساحلي الدولي في قلب الساحل الشمالي", "en": "On the International Coastal Road, in the heart of the North Coast"},
         "location": {
@@ -140,7 +140,7 @@ PROJECTS = {
         "ready": True,
         "area": {"ar": "أكتوبر — غرب القاهرة", "en": "6th of October — West Cairo"},
         "region": {"ar": "الجيزة", "en": "Giza"},
-        "price_from": 7090120,
+        "price_from": 9932900,
         "delivery": "2029 – 2031",
         "deliv_years": 4,  # label on every unit card
         "types": {"ar": ["شقق", "تاون هاوس", "فيلات"], "en": ["Apartments", "Town Houses", "Villas"]},
@@ -165,21 +165,21 @@ PROJECTS = {
         "seo": {
             "ar": {
                 "title": "بادية بالم هيلز أكتوبر | أسعار Badya وخطط السداد 2026",
-                "desc": "بادية بالم هيلز في أكتوبر: شقق متشطبة بالكامل تبدأ من 7,090,120 جنيه، وتاون هاوس وفيلات. مقدم 1.5% وتقسيط حتى 12 سنة، وخصم حتى 43% على 6 سنوات.",
+                "desc": "بادية بالم هيلز في أكتوبر: شقق متشطبة بالكامل تبدأ من 9,932,900 جنيه، وتاون هاوس وفيلات. مقدم 1.5% وتقسيط حتى 12 سنة، وخصم حتى 43% على 6 سنوات.",
             },
             "en": {
                 "title": "Badya Palm Hills October | Prices & Payment Plans 2026",
-                "desc": "Badya by Palm Hills in 6th of October: fully finished apartments from EGP 7,090,120, plus town houses and villas. 1.5% down payment, up to 12 years, up to 43% off on 6 years.",
+                "desc": "Badya by Palm Hills in 6th of October: fully finished apartments from EGP 9,932,900, plus town houses and villas. 1.5% down payment, up to 12 years, up to 43% off on 6 years.",
             },
         },
         "about": {
             "ar": [
                 "Badya مدينة متكاملة من Palm Hills Developments في السادس من أكتوبر، على طريق الواحات، ومتقسمة لـ 6 أحياء لكل حي تخطيطه وخدماته، ومتصلة ببعض عن طريق مركز تجاري وخدمي اسمه The Core.",
-                "المدينة قايمة على فكرة المدينة الذكية والخضراء، وفيها جامعة بادية الدولية ومدارس ونوادي رياضية ومسارات للمشي والدراجات. المتاح حاليًا في الحي الثاني والحي السادس: شقق متشطبة بالكامل من غرفة لـ 3 غرف، وتاون هاوس وفيلات Core & Shell.",
+                "المدينة قايمة على فكرة المدينة الذكية والخضراء، وفيها جامعة بادية الدولية ومدارس ونوادي رياضية ومسارات للمشي والدراجات. المتاح حاليًا في الحي الثاني والحي السادس: شقق متشطبة بالكامل من غرفتين لـ 3 غرف، وتاون هاوس وفيلات Core & Shell.",
             ],
             "en": [
                 "Badya is an integrated city by Palm Hills Developments in 6th of October on Al Wahat Road, divided into 6 districts, each with its own plan and services, connected through a central hub called The Core.",
-                "The city is built around a smart, green concept, with Badya International University, schools, sports clubs and walking and cycling trails. Units available now are in Districts 2 and 6: fully finished one- to three-bedroom apartments, plus core & shell town houses and villas.",
+                "The city is built around a smart, green concept, with Badya International University, schools, sports clubs and walking and cycling trails. Units available now are in Districts 2 and 6: fully finished two- and three-bedroom apartments, plus core & shell town houses and villas.",
             ],
         },
         "facts": [
@@ -202,24 +202,22 @@ PROJECTS = {
              "en": ("Fully finished apartments", "Apartments are delivered finished; the price shown includes finishing.")},
         ],
         "units": [
-            {"name": "1 Bedroom Apartment", "sub": {"ar": "شقة غرفة نوم واحدة", "en": "One-bedroom apartment"},
-             "area": "58 – 70", "delivery": "2029 – 2031", "price": 7090120, "finish": "ff", "badges": ["Typical", "Garden", "Penthouse"], "imgs": ["apartments-a-s", "apartments-b-s"]},
             {"name": "2 Bedroom Apartment", "sub": {"ar": "شقة غرفتين نوم", "en": "Two-bedroom apartment"},
-             "area": "93 – 135", "delivery": "2029 – 2031", "price": 9759360, "finish": "ff", "badges": ["Typical", "Garden", "Penthouse"], "imgs": ["apartments-b-s", "apartments-c-s"]},
+             "area": "99 – 135", "delivery": "2029 – 2031", "price": 9932900, "finish": "ff", "badges": ["Typical", "Garden", "Penthouse"], "imgs": ["apartments-b-s", "apartments-c-s"]},
             {"name": "3 Bedroom Apartment", "sub": {"ar": "شقة 3 غرف نوم", "en": "Three-bedroom apartment"},
-             "area": "125 – 168", "delivery": "2029 – 2031", "price": 11825000, "finish": "ff", "badges": ["Typical", "Garden", "Penthouse"], "imgs": ["apartments-c-s", "apartments-garden-s"]},
+             "area": "125 – 168", "delivery": "2029 – 2030", "price": 12035500, "finish": "ff", "badges": ["Typical", "Garden", "Penthouse"], "imgs": ["apartments-c-s", "apartments-garden-s"]},
             {"name": "Town House Middle", "sub": {"ar": "تاون هاوس ميدل — روف 68 م²", "en": "Middle town house — 68 m² roof"},
-             "bua": "190.5", "land": "189.5", "price": 22005000, "finish": "cs", "badges": [], "imgs": ["town-houses-s", "town-houses-lagoon-s"]},
+             "bua": "190.5", "land": "189.5", "price": 22392000, "finish": "cs", "badges": [], "imgs": ["town-houses-s", "town-houses-lagoon-s"]},
             {"name": "Town House Corner", "sub": {"ar": "تاون هاوس كورنر", "en": "Corner town house"},
-             "bua": "194", "land": "230", "price": 23968000, "finish": "cs", "badges": [], "imgs": ["town-houses-lagoon-s", "town-houses-s"]},
+             "bua": "194", "land": "230", "price": 24389000, "finish": "cs", "badges": [], "imgs": ["town-houses-lagoon-s", "town-houses-s"]},
             {"name": "Villa N2", "sub": {"ar": "فيلا مستقلة", "en": "Standalone villa"},
-             "bua": "180", "land": "255", "price": 25762000, "finish": "cs", "badges": [], "imgs": ["villa-a-s", "villa-b-s"]},
+             "bua": "180", "land": "255", "price": 26214000, "finish": "cs", "badges": [], "imgs": ["villa-a-s", "villa-b-s"]},
             {"name": "Villa Z2", "sub": {"ar": "فيلا مستقلة", "en": "Standalone villa"},
-             "bua": "275.5", "land": "401", "price": 34745000, "finish": "cs", "badges": [], "imgs": ["villa-b-s", "villa-pool-s"]},
+             "bua": "275.5", "land": "401", "price": 35371000, "finish": "cs", "badges": [], "imgs": ["villa-b-s", "villa-pool-s"]},
             {"name": "Villa X2", "sub": {"ar": "فيلا مستقلة", "en": "Standalone villa"},
-             "bua": "364", "land": "550", "price": 43189000, "finish": "cs", "badges": [], "imgs": ["villa-pool-s", "villa-c-s"]},
+             "bua": "364", "land": "550", "price": 43965000, "finish": "cs", "badges": [], "imgs": ["villa-pool-s", "villa-c-s"]},
             {"name": "Villa W2", "sub": {"ar": "فيلا مستقلة", "en": "Standalone villa"},
-             "bua": "466", "land": "750", "price": 57780000, "finish": "cs", "badges": [], "imgs": ["villa-night-s", "villa-modern-s"]},
+             "bua": "466", "land": "750", "price": 59970000, "finish": "cs", "badges": [], "imgs": ["villa-night-s", "villa-modern-s"]},
         ],
         "loc_p": {"ar": "على طريق الواحات في قلب أكتوبر، ومتصلة بأهم محاور غرب القاهرة", "en": "On Al Wahat Road in the heart of October, linked to West Cairo's main roads"},
         "location": {
@@ -247,7 +245,7 @@ PROJECTS = {
             {"img": "site-street", "cap": {"ar": "من أرض المشروع", "en": "On site"}},
         ],
     },
-    # Prices: PHD Availability 22 Nov 2026, project "PX" (Phase 1 + 2), lowest Grand Total per type.
+    # Prices: Sales Availability 2 Dec 2026, project "PX" (Phase 1 + 2), lowest Grand Total per type.
     # Payment plans: from Abdo on 22 Nov 2026 — apartments 5% / 10 years (discount per shorter term);
     # town houses & villas 5% + 5% after 3 months over 7.5 years.
     # Finishing: apartments are FFAI (fully finished) in the sheet; houses carry no finishing label for now.
@@ -259,7 +257,7 @@ PROJECTS = {
         "area": {"ar": "أكتوبر — غرب القاهرة", "en": "6th of October — West Cairo"},
         "region": {"ar": "الجيزة", "en": "Giza"},
         "aliases": ["P/X", "PX Palm Hills", "بي اكس بالم هيلز", "PX October"],
-        "price_from": 15226000,
+        "price_from": 16244000,
         "delivery": "2028",
         "types": {"ar": ["شقق", "تاون هاوس", "فيلات"], "en": ["Apartments", "Town Houses", "Villas"]},
         "units_note": {
@@ -282,21 +280,21 @@ PROJECTS = {
         "seo": {
             "ar": {
                 "title": "PX بالم هيلز أكتوبر | أسعار بي اكس وخطط السداد 2026",
-                "desc": "PX بالم هيلز في أكتوبر: شقق متشطبة بالكامل تبدأ من 15,226,000 جنيه وتاون هاوس وفيلات، استلام سنتين. مقدم 5% وتقسيط حتى 10 سنوات، وخصم حتى 40%.",
+                "desc": "PX بالم هيلز في أكتوبر: شقق متشطبة بالكامل تبدأ من 16,244,000 جنيه وتاون هاوس وفيلات، استلام سنتين. مقدم 5% وتقسيط حتى 10 سنوات، وخصم حتى 40%.",
             },
             "en": {
                 "title": "PX Palm Hills October | Prices & Payment Plans 2026",
-                "desc": "PX by Palm Hills in October: fully finished apartments from EGP 15,226,000, town houses and villas, delivery in 2 years. 5% down, up to 10 years, up to 40% off.",
+                "desc": "PX by Palm Hills in October: fully finished apartments from EGP 16,244,000, town houses and villas, delivery in 2 years. 5% down, up to 10 years, up to 40% off.",
             },
         },
         "about": {
             "ar": [
                 "PX (P/X) مشروع سكني من Palm Hills Developments على أعلى نقطة في منطقة بالم هيلز أكتوبر بغرب القاهرة، فالوحدات على مستويات مرتفعة بإطلالات مفتوحة على الأهرامات وملاعب الجولف المجاورة.",
-                "رغم إنه أعلى من باقي المشاريع، PX في النص بين مشاريع بالم هيلز في أكتوبر، وقريب من Palm Central والأندية والمولات. جوه المشروع فندق The St. Regis Palm Hills بشقق فندقية وبراندد ريزيدنسز، وامتداد جديد لنادي بالم هيلز الرياضي. المتاح: شقق متشطبة بالكامل من غرفة لـ 3 غرف ونانى، وتاون هاوس وفيلات، والاستلام خلال سنتين.",
+                "رغم إنه أعلى من باقي المشاريع، PX في النص بين مشاريع بالم هيلز في أكتوبر، وقريب من Palm Central والأندية والمولات. جوه المشروع فندق The St. Regis Palm Hills بشقق فندقية وبراندد ريزيدنسز، وامتداد جديد لنادي بالم هيلز الرياضي. المتاح: شقق متشطبة بالكامل من غرفة لـ 3 غرف، وتاون هاوس وفيلات، والاستلام خلال سنتين.",
             ],
             "en": [
                 "PX (P/X) is a residential project by Palm Hills Developments on the highest point of the Palm Hills October area in West Cairo, so homes sit on raised levels with open views of the Pyramids and the neighbouring golf courses.",
-                "Although it sits higher than the other projects, PX is central to Palm Hills' October communities, close to Palm Central, the clubs and the malls. Inside the project are The St. Regis Palm Hills hotel, with serviced apartments and branded residences, and a new extension of Palm Hills Sports Club. Available now: fully finished one- to three-bedroom-plus-nanny apartments, town houses and villas, with delivery in 2 years.",
+                "Although it sits higher than the other projects, PX is central to Palm Hills' October communities, close to Palm Central, the clubs and the malls. Inside the project are The St. Regis Palm Hills hotel, with serviced apartments and branded residences, and a new extension of Palm Hills Sports Club. Available now: fully finished one- to three-bedroom apartments, town houses and villas, with delivery in 2 years.",
             ],
         },
         "facts": [
@@ -320,21 +318,19 @@ PROJECTS = {
         ],
         "units": [
             {"name": "1 Bedroom Apartment", "sub": {"ar": "شقة غرفة نوم واحدة", "en": "One-bedroom apartment"},
-             "area": "77.84", "down": "5%", "price": 15226000, "finish": "ff", "badges": ["Typical"], "deliv_txt": {"ar": "استلام سنتين", "en": "Delivery in 2 years"}, "imgs": ["apartments-a-s", "apartments-c-s"]},
+             "area": "77.84", "down": "5%", "price": 16244000, "finish": "ff", "badges": ["Typical"], "deliv_txt": {"ar": "استلام سنتين", "en": "Delivery in 2 years"}, "imgs": ["apartments-a-s", "apartments-c-s"]},
             {"name": "2 Bedroom Apartment", "sub": {"ar": "شقة غرفتين نوم", "en": "Two-bedroom apartment"},
-             "area": "119.16 – 139.65", "down": "5%", "price": 20510000, "finish": "ff", "badges": ["Typical", "Garden", "Penthouse"], "deliv_txt": {"ar": "استلام سنتين", "en": "Delivery in 2 years"}, "imgs": ["apartments-b-s", "apartments-night-s"]},
+             "area": "119.16 – 139.65", "down": "5%", "price": 23267000, "finish": "ff", "badges": ["Typical", "Garden", "Penthouse"], "deliv_txt": {"ar": "استلام سنتين", "en": "Delivery in 2 years"}, "imgs": ["apartments-b-s", "apartments-night-s"]},
             {"name": "3 Bedroom Apartment", "sub": {"ar": "شقة 3 غرف نوم", "en": "Three-bedroom apartment"},
-             "area": "144.18 – 171.80", "down": "5%", "price": 26319000, "finish": "ff", "badges": ["Typical", "Garden"], "deliv_txt": {"ar": "استلام سنتين", "en": "Delivery in 2 years"}, "imgs": ["apartments-c-s", "apartments-d-s"]},
-            {"name": "3 Bedroom + Nanny Apartment", "sub": {"ar": "شقة 3 غرف نوم + غرفة نانى", "en": "Three bedrooms plus a nanny room"},
-             "area": "170.17 – 171.17", "down": "5%", "price": 26547000, "finish": "ff", "badges": ["Typical"], "deliv_txt": {"ar": "استلام سنتين", "en": "Delivery in 2 years"}, "imgs": ["apartments-night-s", "apartments-a-s"]},
+             "area": "152.90 – 164.48", "down": "5%", "price": 27306000, "finish": "ff", "badges": ["Typical", "Garden"], "deliv_txt": {"ar": "استلام سنتين", "en": "Delivery in 2 years"}, "imgs": ["apartments-c-s", "apartments-d-s"]},
             {"name": "Town House Middle", "sub": {"ar": "تاون هاوس ميدل — بنتهاوس 31.71 م² وروف 44.05 م²", "en": "Middle town house — 31.71 m² penthouse, 44.05 m² roof"},
-             "bua": "200.72", "land": "212", "price": 29538000, "finish": "cs", "badges": ["Penthouse", "Roof"], "deliv_txt": {"ar": "استلام سنتين", "en": "Delivery in 2 years"}, "imgs": ["town-houses-a-s", "town-houses-b-s", "town-houses-walk-s"]},
+             "bua": "200.72", "land": "212", "price": 30058000, "finish": "cs", "badges": ["Penthouse", "Roof"], "deliv_txt": {"ar": "استلام سنتين", "en": "Delivery in 2 years"}, "imgs": ["town-houses-a-s", "town-houses-b-s", "town-houses-walk-s"]},
             {"name": "Town House Corner", "sub": {"ar": "تاون هاوس كورنر — بنتهاوس 30.24 م² وروف 52.95 م²", "en": "Corner town house — 30.24 m² penthouse, 52.95 m² roof"},
-             "bua": "213.61", "land": "215.5", "price": 34922000, "finish": "cs", "badges": ["Penthouse", "Roof"], "deliv_txt": {"ar": "استلام سنتين", "en": "Delivery in 2 years"}, "imgs": ["town-houses-b-s", "town-houses-a-s"]},
+             "bua": "213.61", "land": "215.5", "price": 35535000, "finish": "cs", "badges": ["Penthouse", "Roof"], "deliv_txt": {"ar": "استلام سنتين", "en": "Delivery in 2 years"}, "imgs": ["town-houses-b-s", "town-houses-a-s"]},
             {"name": "Villa 1", "sub": {"ar": "فيلا مستقلة — بنتهاوس 44.69 م² وروف 79.29 م²", "en": "Standalone villa — 44.69 m² penthouse, 79.29 m² roof"},
-             "bua": "313.67", "land": "420.06 – 470.28", "price": 54670000, "finish": "cs", "badges": ["Penthouse", "Roof"], "deliv_txt": {"ar": "استلام سنتين", "en": "Delivery in 2 years"}, "imgs": ["villa-pool-s", "villa-a-s", "villa-c-s"]},
+             "bua": "313.67", "land": "420.06 – 470.28", "price": 55784000, "finish": "cs", "badges": ["Penthouse", "Roof"], "deliv_txt": {"ar": "استلام سنتين", "en": "Delivery in 2 years"}, "imgs": ["villa-pool-s", "villa-a-s", "villa-c-s"]},
             {"name": "Villa 5", "sub": {"ar": "فيلا مستقلة — بنتهاوس 46.20 م² وروف 103.89 م²", "en": "Standalone villa — 46.20 m² penthouse, 103.89 m² roof"},
-             "bua": "428.04", "land": "545.16", "price": 68880000, "finish": "cs", "badges": ["Penthouse", "Roof"], "deliv_txt": {"ar": "استلام سنتين", "en": "Delivery in 2 years"}, "imgs": ["villa-night-s", "villa-b-s"]},
+             "bua": "428.04", "land": "545.16", "price": 70280000, "finish": "cs", "badges": ["Penthouse", "Roof"], "deliv_txt": {"ar": "استلام سنتين", "en": "Delivery in 2 years"}, "imgs": ["villa-night-s", "villa-b-s"]},
         ],
         "loc_p": {"ar": "على أعلى نقطة في بالم هيلز أكتوبر، وفي النص بين مشاريع بالم هيلز في غرب القاهرة",
                   "en": "On the highest point of Palm Hills October, central to Palm Hills' West Cairo communities"},
@@ -375,7 +371,7 @@ PROJECTS = {
         "ready": True,
         "area": {"ar": "القاهرة الجديدة", "en": "New Cairo"},
         "region": {"ar": "القاهرة", "en": "Cairo"},
-        "price_from": 29189000,
+        "price_from": 29702000,
         "delivery": "2031",
         "deliv_years": 4,  # label on every unit card
         "types": {"ar": ["Family Homes", "تاون هاوس", "فيلات"], "en": ["Family Homes", "Town Houses", "Villas"]},
@@ -397,11 +393,11 @@ PROJECTS = {
         "seo": {
             "ar": {
                 "title": "97 هيلز بالم هيلز | أسعار 97 Hills وخطط السداد 2026",
-                "desc": "97 Hills من بالم هيلز: Family Homes وتاون هاوس متشطبة بالكامل وفيلات. الأسعار تبدأ من 29,189,000 جنيه بمقدم 2.8% وتقسيط حتى 10 سنوات. استلام 2031.",
+                "desc": "97 Hills من بالم هيلز: Family Homes وتاون هاوس متشطبة بالكامل وفيلات. الأسعار تبدأ من 29,702,000 جنيه بمقدم 2.8% وتقسيط حتى 10 سنوات. استلام 2031.",
             },
             "en": {
                 "title": "97 Hills Palm Hills | Prices & Payment Plans 2026",
-                "desc": "97 Hills by Palm Hills: fully finished family homes and town houses, plus villas. From EGP 29,189,000 with 2.8% down payment and up to 10 years. Delivery 2031.",
+                "desc": "97 Hills by Palm Hills: fully finished family homes and town houses, plus villas. From EGP 29,702,000 with 2.8% down payment and up to 10 years. Delivery 2031.",
             },
         },
         "about": {
@@ -435,19 +431,17 @@ PROJECTS = {
         ],
         "units": [
             {"name": "Family Home with Penthouse", "sub": {"ar": "بنتهاوس بروف 120 م²", "en": "Penthouse with a 120 m² roof"},
-             "area": "193", "price": 29189000, "finish": "ff", "badges": ["Penthouse"], "imgs": ["town-houses-s"]},
+             "area": "193", "price": 29702000, "finish": "ff", "badges": ["Penthouse"], "imgs": ["town-houses-s"]},
             {"name": "Family Home with Garden", "sub": {"ar": "أرضي بجاردن حتى 195 م²", "en": "Ground floor with up to 195 m² garden"},
-             "area": "183", "price": 30091000, "finish": "ff", "badges": ["Garden"], "imgs": ["town-houses-s"]},
-            {"name": "Town House Middle", "sub": {"ar": "تاون هاوس ميدل — روف 73 م²", "en": "Middle town house — 73 m² roof"},
-             "bua": "224", "land": "260", "price": 35548000, "finish": "ff", "badges": [], "imgs": ["town-houses-s"]},
+             "area": "183", "price": 30618000, "finish": "ff", "badges": ["Garden"], "imgs": ["town-houses-s"]},
             {"name": "Town House Corner", "sub": {"ar": "تاون هاوس كورنر — روف 74 م²", "en": "Corner town house — 74 m² roof"},
-             "bua": "225.5", "land": "264.5", "price": 39210000, "finish": "ff", "badges": [], "imgs": ["town-houses-s"]},
+             "bua": "225.5", "land": "264.5", "price": 39898000, "finish": "ff", "badges": [], "imgs": ["town-houses-s"]},
             {"name": "Villa Type C", "sub": {"ar": "فيلا مستقلة — روف 48 م²", "en": "Standalone villa — 48 m² roof"},
-             "bua": "206", "land": "287.5", "price": 41610000, "finish": "cs", "badges": [], "imgs": ["villa-s"]},
+             "bua": "206", "land": "287.5", "price": 42749000, "finish": "cs", "badges": [], "imgs": ["villa-s"]},
             {"name": "Villa Type B", "sub": {"ar": "فيلا مستقلة — روف 61 م²", "en": "Standalone villa — 61 m² roof"},
-             "bua": "251.5", "land": "384.5", "price": 53527000, "finish": "cs", "badges": [], "imgs": ["villa-s"]},
+             "bua": "251.5", "land": "384.5", "price": 54886000, "finish": "cs", "badges": [], "imgs": ["villa-s"]},
             {"name": "Villa Type A", "sub": {"ar": "فيلا مستقلة — روف 123 م²", "en": "Standalone villa — 123 m² roof"},
-             "bua": "416.5", "land": "566", "price": 69038000, "finish": "cs", "badges": [], "imgs": ["villa-s"]},
+             "bua": "416.5", "land": "566", "price": 70249000, "finish": "cs", "badges": [], "imgs": ["villa-s"]},
         ],
         "loc_p": {"ar": "في القاهرة الجديدة، قريب من أهم محاور شرق القاهرة", "en": "In New Cairo, close to East Cairo's main roads"},
         "location": {
@@ -466,7 +460,7 @@ PROJECTS = {
         },
         "gallery": [],
     },
-    # Prices: Sales Availability 19 Nov 2026, project "Village de la Capitale" (VDLC Phase 1 + 2), lowest Grand Total per type.
+    # Prices: Sales Availability 2 Dec 2026, project "Village de la Capitale" (VDLC Phase 1 + 2), lowest Grand Total per type.
     # Payment plan: from Abdo on 22 Nov 2026 (1.5% down, 12 years; 15% off on 10 years) — the only plan for now.
     # No finishing labels on this project for now (Abdo, 22 Nov 2026).
     # SEO: slug + title + H1 second line target "بالم هيلز العاصمة" (the higher-volume search); the project name stays the brand.
@@ -484,7 +478,7 @@ PROJECTS = {
             "en": ("Is Palm Hills New Capital the same as Village de la Capitale?",
                    "Yes. Village de la Capitale is the Palm Hills project in the New Administrative Capital and the company's first residential community there, in the R4 district."),
         },
-        "price_from": 7127000,
+        "price_from": 7253000,
         "delivery": "2031",
         "deliv_years": 4,  # same as 97 Hills (2031)
         "types": {"ar": ["شقق", "تاون هاوس", "فيلات"], "en": ["Apartments", "Town Houses", "Villas"]},
@@ -502,11 +496,11 @@ PROJECTS = {
         "seo": {
             "ar": {
                 "title": "بالم هيلز العاصمة | أسعار فيلاج دي لا كابيتال 2026",
-                "desc": "بالم هيلز العاصمة الإدارية (فيلاج دي لا كابيتال): شقق تبدأ من 7,127,000 جنيه وتاون هاوس وفيلات. مقدم 1.5% وتقسيط حتى 12 سنة، وخصم 15% على 10 سنوات.",
+                "desc": "بالم هيلز العاصمة الإدارية (فيلاج دي لا كابيتال): شقق تبدأ من 7,253,000 جنيه وتاون هاوس وفيلات. مقدم 1.5% وتقسيط حتى 12 سنة، وخصم 15% على 10 سنوات.",
             },
             "en": {
                 "title": "Palm Hills New Capital | Village de la Capitale Prices 2026",
-                "desc": "Palm Hills New Capital (Village de la Capitale): apartments from EGP 7,127,000, town houses and villas. 1.5% down, up to 12 years, 15% off on 10 years.",
+                "desc": "Palm Hills New Capital (Village de la Capitale): apartments from EGP 7,253,000, town houses and villas. 1.5% down, up to 12 years, 15% off on 10 years.",
             },
         },
         "about": {
@@ -541,19 +535,19 @@ PROJECTS = {
         ],
         "units": [
             {"name": "1 Bedroom Apartment", "sub": {"ar": "شقة غرفة نوم واحدة", "en": "One-bedroom apartment"},
-             "area": "61.5 – 62.5", "price": 7127000, "badges": ["Typical", "Garden"], "imgs": ["apartments-a-s", "apartments-lagoon-s"]},
+             "area": "61.5 – 62.5", "price": 7253000, "badges": ["Typical", "Garden"], "imgs": ["apartments-a-s", "apartments-lagoon-s"]},
             {"name": "2 Bedroom Apartment", "sub": {"ar": "شقة غرفتين نوم", "en": "Two-bedroom apartment"},
-             "area": "94 – 102", "price": 10867000, "badges": ["Typical", "Garden"], "imgs": ["apartments-lagoon-s", "apartments-pool-s"]},
+             "area": "94 – 102", "price": 11058000, "badges": ["Typical", "Garden"], "imgs": ["apartments-lagoon-s", "apartments-pool-s"]},
             {"name": "3 Bedroom Apartment", "sub": {"ar": "شقة 3 غرف نوم", "en": "Three-bedroom apartment"},
-             "area": "146 – 150", "price": 14809000, "badges": ["Typical"], "imgs": ["apartments-pool-s", "apartments-a-s"]},
+             "area": "146 – 150", "price": 15070000, "badges": ["Typical"], "imgs": ["apartments-pool-s", "apartments-a-s"]},
             {"name": "Town House Middle", "sub": {"ar": "تاون هاوس ميدل — روف 59.5 م²", "en": "Middle town house — 59.5 m² roof"},
-             "bua": "176.5", "land": "186", "price": 24783000, "badges": [], "imgs": ["town-house-s"]},
+             "bua": "176.5", "land": "186", "price": 25219000, "badges": [], "imgs": ["town-house-s"]},
             {"name": "Town House Corner", "sub": {"ar": "تاون هاوس كورنر — روف 59.5 م²", "en": "Corner town house — 59.5 m² roof"},
-             "bua": "176.5", "land": "186", "price": 27284000, "badges": [], "imgs": ["town-house-s"]},
+             "bua": "176.5", "land": "186", "price": 27763000, "badges": [], "imgs": ["town-house-s"]},
             {"name": "Villa C", "sub": {"ar": "فيلا مستقلة", "en": "Standalone villa"},
-             "bua": "185", "land": "282", "price": 31844000, "badges": [], "imgs": ["villa-patio-s", "villas-pool-s"]},
+             "bua": "185", "land": "282", "price": 32533000, "badges": [], "imgs": ["villa-patio-s", "villas-pool-s"]},
             {"name": "Villa A", "sub": {"ar": "فيلا مستقلة — روف 91.5 م²", "en": "Standalone villa — 91.5 m² roof"},
-             "bua": "262", "land": "371.5", "price": 44970000, "badges": [], "imgs": ["villas-pool-s", "villa-patio-s"]},
+             "bua": "262", "land": "371.5", "price": 45758000, "badges": [], "imgs": ["villas-pool-s", "villa-patio-s"]},
         ],
         "loc_p": {"ar": "أقرب كمبوند سكني في العاصمة الإدارية للقاهرة الجديدة", "en": "The New Capital's closest residential community to New Cairo"},
         "location": {
